@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Session delete",
+    "description": "Permanently delete sessions that DSH can otherwise only archive. Adds Delete to the session context menu (no row icon). The confirmation dialog explains that the local session log, archive/pin records and cached projection are removed, and that running work for that session is stopped first. The delete action is also exposed as the sessionDelete/deleteSession Host Remote method."
+  }
+}
